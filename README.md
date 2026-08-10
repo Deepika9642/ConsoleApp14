@@ -2,6 +2,14 @@
 
 Welcome to CorpX documentation! Our documentation serves as a vital resource for understanding our products, services, and processes. It ensures clarity, consistency, and accessibility for both internal teams and external users. We value your contributions to keeping our documentation robust and up-to-date.
 
+## Project Links
+GitHub Repository:
+https://github.com/Deepika9642/ConsoleApp14
+
+Knowledge Base Website:
+https://kdg4ubmlpe.prod.udacity-student-workspaces.com/proxy/8080/
+
+
 ## Why Documentation Matters
 
 Clear and comprehensive documentation is essential for several reasons:
