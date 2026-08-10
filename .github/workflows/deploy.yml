@@ -45,7 +45,7 @@ concurrency:
           done
         env:
           URL_CHECKER_TIMEOUT: 10
- build:
+  build:
     needs: test
     runs-on: ubuntu-latest
  
@@ -60,7 +60,8 @@ concurrency:
           cache: npm
  
       - run: npm ci
-            - name: Set PATH_PREFIX
+ 
+      - name: Set PATH_PREFIX
         run: echo "PATH_PREFIX=/${{ github.event.repository.name }}/" >> $GITHUB_ENV
  
       - name: Build site
@@ -70,9 +71,11 @@ concurrency:
         uses: actions/upload-pages-artifact@v3
         with:
           path: _site
-      deploy:
+ 
+  deploy:
     needs: build
     runs-on: ubuntu-latest
+ 
     environment:
       name: github-pages
       url: ${{ steps.deployment.outputs.page_url }}
