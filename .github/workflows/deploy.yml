@@ -42,7 +42,7 @@ jobs:
  
       - name: Run scripts
         run: |
-          for script in script/*; do
+          for script in script/*.js; do
             node "$script"
           done
         env:
